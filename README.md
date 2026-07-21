@@ -7,7 +7,7 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="25" height="25" /> About Me
 
 ```yaml
-name: Xavier Zuñiga
+name: Geovanni Zuñiga
 alias: nnyez
 location: Ecuador
 university: Universidad Politécnica Salesiana
