@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=500&color=00B4D8&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Geovanni+Z%C3%BA%C3%B1iga;Backend+%26+Full-Stack+Developer;Java+%7C+TypeScript+%7C+Spring+Boot;Welcome+to+my+GitHub+profile!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=500&color=00B4D8&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Xavier+Zu%C3%B1iga;Backend+Engineer+%26+CS+Student;TypeScript+%7C+NestJS+%7C+React;AI+%7C+DevOps+%7C+3D+Printing;Welcome+to+my+GitHub!" alt="Typing SVG" />
 </div>
 
 ---
@@ -7,26 +7,25 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="25" height="25" /> About Me
 
 ```yaml
-name: Geovanni Zúñiga
+name: Xavier Zuñiga
 alias: nnyez
-location: [Ecuador]
-currently: Software Developer
-languages:
-  - Java
-  - TypeScript
-  - Python
-  - HTML & CSS
+location: Ecuador
+university: Universidad Politécnica Salesiana
+degree: Computer Science
 focus:
-  - Backend Development
-  - API Design
-  - Full-Stack Applications
-learning:
-  - GraphQL
-  - Cloud Computing
-hobbies:
-  - Coding
-  - Tech Exploration
-  - Problem Solving
+  - Backend Engineering & API Architecture
+  - Full-Stack with JS/TS Ecosystem
+  - AI/LLM Integration & Local Deployment
+  - DevOps & Containerization
+build:
+  - Modern apps with NestJS, React, Next.js
+  - BaaS-powered architectures
+  - 3D printed prototypes & functional parts
+experimenting:
+  - Local LLMs for code & research
+  - System optimization & hardware tuning
+fun_fact:
+  - I edit video too — audiovisual production & render optimization
 ```
 
 ---
@@ -34,22 +33,23 @@ hobbies:
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" alt="Gear" width="25" height="25" /> Tech Stack
 
 ### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Frameworks & Libraries
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-### Tools & Databases
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Tools & Platforms
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
@@ -98,7 +98,7 @@ hobbies:
 ---
 
 <div align="center">
-  <i>"Code is like humor. When you have to explain it, it's bad."</i>
+  <b>Thanks for stopping by!</b> ⭐
   <br/>
-  <b>Thanks for visiting!</b> ⭐
+  <i>Building, breaking, learning — every day.</i>
 </div>
