@@ -9,7 +9,7 @@
 ```yaml
 name: Geovanni Zúñiga
 alias: nnyez
-location: [Mexico]
+location: [Ecuador]
 currently: Software Developer
 languages:
   - Java
@@ -59,12 +59,13 @@ hobbies:
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="25" height="25" /> GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nnyez&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nnyez&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nnyez&theme=tokyonight" alt="Profile Details" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nnyez&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nnyez&theme=tokyonight" alt="Stats" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nnyez&theme=tokyonight" alt="Repos per Language" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nnyez&theme=tokyonight" alt="Most Commit Language" />
 </div>
 
 ---
